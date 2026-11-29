@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-11-27T06:12:41.906000+00:00",
+ "updatedAt": "2026-11-28T06:08:29.681000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.0,
+  "hoursSinceNewestPage": 23.1,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 33,
-  "observedHours": 762.06,
-  "polls": 176196,
-  "candidates": 149755,
+  "days": 34,
+  "observedHours": 786.41,
+  "polls": 181949,
+  "candidates": 154749,
   "clearedCosts": 18,
   "wouldHaveFired": 3,
-  "chases": 7740
+  "chases": 8011
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-11-26",
-   "heartbeat": "Nov 26, 23:59 ET"
+   "latest": "2026-11-27",
+   "heartbeat": "Nov 27, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-11-27",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.35 h observed, 5,734 polls, 4,983 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.35,
+    "polls": 5734,
+    "candidates": 4983,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 271,
+    "studyObservedHours": 786.41,
+    "studyTargetHours": 168,
+    "lastPoll": "Nov 27, 23:59 ET",
+    "block": 528197210
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-27/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-11-27.pdf"
+  },
+  {
    "date": "2026-11-26",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.46 h observed, 5,732 polls, 4,856 candidates, 1 cleared costs, 0 would have fired; 267 chases; best +0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.",
+   "line": "24.46 h observed, 5,751 polls, 4,867 candidates, 1 cleared costs, 0 would have fired; 267 chases; best +0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.",
    "stats": {
     "observedHours": 24.46,
-    "polls": 5732,
-    "candidates": 4856,
+    "polls": 5751,
+    "candidates": 4867,
     "cleared": 1,
     "wouldFire": 0,
     "chases": 267,

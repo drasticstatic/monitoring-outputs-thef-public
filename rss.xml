@@ -5,13 +5,20 @@
     <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/</link>
     <atom:link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/rss.xml" rel="self" type="application/rss+xml"/>
     <description>What the lab's monitor-only observers saw, one line a day. No wallet, no orders, no proposals.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 06:12:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 06:08:29 +0000</lastBuildDate>
+    <item>
+      <title>Arbitrage, 2026-11-27</title>
+      <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-27/README.md</link>
+      <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-27/README.md</guid>
+      <pubDate>Sat, 28 Nov 2026 06:08:29 +0000</pubDate>
+      <description>24.35 h observed, 5,734 polls, 4,983 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</description>
+    </item>
     <item>
       <title>Arbitrage, 2026-11-26</title>
       <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-26/README.md</link>
       <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-26/README.md</guid>
-      <pubDate>Fri, 27 Nov 2026 06:12:41 +0000</pubDate>
-      <description>24.46 h observed, 5,732 polls, 4,856 candidates, 1 cleared costs, 0 would have fired; 267 chases; best +0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.</description>
+      <pubDate>Sat, 28 Nov 2026 06:08:29 +0000</pubDate>
+      <description>24.46 h observed, 5,751 polls, 4,867 candidates, 1 cleared costs, 0 would have fired; 267 chases; best +0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.</description>
     </item>
     <item>
       <title>Arbitrage, 2026-11-25</title>
