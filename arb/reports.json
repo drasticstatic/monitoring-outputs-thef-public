@@ -2,16 +2,58 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-11-30",
+      "partial": false,
+      "generatedAt": "2026-12-01T05:03:38.673Z",
+      "line": "24.33 h observed, 5,721 polls, 4,910 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+      "page": "arb/2026-11-30/README.md",
+      "pdf": "pdf/arb/2026-11-30.pdf",
+      "stats": {
+        "observedHours": 24.33,
+        "polls": 5721,
+        "candidates": 4910,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 280,
+        "studyObservedHours": 853.63,
+        "studyTargetHours": 168,
+        "lastPoll": "Nov 30, 23:59 ET",
+        "block": 529052685
+      },
+      "bytes": 9509
+    },
+    {
+      "date": "2026-11-29",
+      "partial": false,
+      "generatedAt": "2026-12-01T05:03:38.327Z",
+      "line": "18.52 h observed, 4,252 polls, 3,659 candidates, 0 cleared costs, 0 would have fired; 205 chases; best -0.000008 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.",
+      "page": "arb/2026-11-29/README.md",
+      "pdf": "pdf/arb/2026-11-29.pdf",
+      "stats": {
+        "observedHours": 18.52,
+        "polls": 4252,
+        "candidates": 3659,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 205,
+        "studyObservedHours": 829.3,
+        "studyTargetHours": 168,
+        "lastPoll": "Nov 29, 23:59 ET",
+        "block": 528752846
+      },
+      "bytes": 8912
+    },
+    {
       "date": "2026-11-28",
       "partial": false,
-      "generatedAt": "2026-11-29T06:03:34.469Z",
-      "line": "24.37 h observed, 5,725 polls, 5,179 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+      "generatedAt": "2026-11-30T06:13:16.196Z",
+      "line": "24.37 h observed, 5,745 polls, 5,198 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
       "page": "arb/2026-11-28/README.md",
       "pdf": "pdf/arb/2026-11-28.pdf",
       "stats": {
         "observedHours": 24.37,
-        "polls": 5725,
-        "candidates": 5179,
+        "polls": 5745,
+        "candidates": 5198,
         "cleared": 0,
         "wouldFire": 0,
         "chases": 278,
@@ -737,5 +779,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-11-29T06:03:34.474Z"
+  "updatedAt": "2026-12-01T05:03:38.679Z"
 }

@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-11-29T06:03:34.469000+00:00",
+ "updatedAt": "2026-12-01T05:03:38.673000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.2,
+  "hoursSinceNewestPage": 0.0,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 35,
-  "observedHours": 810.78,
-  "polls": 187693,
-  "candidates": 159947,
+  "days": 37,
+  "observedHours": 853.63,
+  "polls": 197686,
+  "candidates": 168535,
   "clearedCosts": 18,
   "wouldHaveFired": 3,
-  "chases": 8289
+  "chases": 8774
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-11-28",
-   "heartbeat": "Nov 28, 23:59 ET"
+   "latest": "2026-11-30",
+   "heartbeat": "Nov 30, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,54 @@
  },
  "entries": [
   {
+   "date": "2026-11-30",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.33 h observed, 5,721 polls, 4,910 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.33,
+    "polls": 5721,
+    "candidates": 4910,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 280,
+    "studyObservedHours": 853.63,
+    "studyTargetHours": 168,
+    "lastPoll": "Nov 30, 23:59 ET",
+    "block": 529052685
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-30/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-11-30.pdf"
+  },
+  {
+   "date": "2026-11-29",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "18.52 h observed, 4,252 polls, 3,659 candidates, 0 cleared costs, 0 would have fired; 205 chases; best -0.000008 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.",
+   "stats": {
+    "observedHours": 18.52,
+    "polls": 4252,
+    "candidates": 3659,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 205,
+    "studyObservedHours": 829.3,
+    "studyTargetHours": 168,
+    "lastPoll": "Nov 29, 23:59 ET",
+    "block": 528752846
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-29/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-11-29.pdf"
+  },
+  {
    "date": "2026-11-28",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.37 h observed, 5,725 polls, 5,179 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+   "line": "24.37 h observed, 5,745 polls, 5,198 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
    "stats": {
     "observedHours": 24.37,
-    "polls": 5725,
-    "candidates": 5179,
+    "polls": 5745,
+    "candidates": 5198,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 278,

@@ -5,13 +5,27 @@
     <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/</link>
     <atom:link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/rss.xml" rel="self" type="application/rss+xml"/>
     <description>What the lab's monitor-only observers saw, one line a day. No wallet, no orders, no proposals.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 06:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:03:38 +0000</lastBuildDate>
+    <item>
+      <title>Arbitrage, 2026-11-30</title>
+      <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-30/README.md</link>
+      <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-30/README.md</guid>
+      <pubDate>Tue, 01 Dec 2026 05:03:38 +0000</pubDate>
+      <description>24.33 h observed, 5,721 polls, 4,910 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</description>
+    </item>
+    <item>
+      <title>Arbitrage, 2026-11-29</title>
+      <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-29/README.md</link>
+      <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-29/README.md</guid>
+      <pubDate>Tue, 01 Dec 2026 05:03:38 +0000</pubDate>
+      <description>18.52 h observed, 4,252 polls, 3,659 candidates, 0 cleared costs, 0 would have fired; 205 chases; best -0.000008 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.</description>
+    </item>
     <item>
       <title>Arbitrage, 2026-11-28</title>
       <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-28/README.md</link>
       <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-11-28/README.md</guid>
-      <pubDate>Sun, 29 Nov 2026 06:03:34 +0000</pubDate>
-      <description>24.37 h observed, 5,725 polls, 5,179 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</description>
+      <pubDate>Mon, 30 Nov 2026 06:13:16 +0000</pubDate>
+      <description>24.37 h observed, 5,745 polls, 5,198 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</description>
     </item>
     <item>
       <title>Arbitrage, 2026-11-27</title>
