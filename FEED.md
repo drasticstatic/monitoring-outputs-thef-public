@@ -6,10 +6,10 @@
 
 | Lane | State | Last heard |
 |---|---|---|
-| Arbitrage (DEX edge study) | current: page for 2026-12-01 | Dec 1, 23:59 ET |
+| Arbitrage (DEX edge study) | current: page for 2026-12-02 | Dec 2, 23:59 ET |
 | Perps listener | not started | not started |
 
-**So far:** 38 full days, 877.6 hours observed, 203,435 polls, 173,417 candidates, 18 cleared costs, **3 would have fired**, 9,045 chases.
+**So far:** 39 full days, 901.7 hours observed, 209,168 polls, 178,231 candidates, 18 cleared costs, **3 would have fired**, 9,310 chases.
 
 ## Following along
 
@@ -21,7 +21,8 @@
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
-| 2026-12-01 | 24.00 h observed, 5,730 polls, 4,869 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-01/README.md) | [PDF](pdf/arb/2026-12-01.pdf) |
+| 2026-12-02 | 24.03 h observed, 5,713 polls, 4,801 candidates, 0 cleared costs, 0 would have fired; 265 chases; best -0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH. | [page](arb/2026-12-02/README.md) | [PDF](pdf/arb/2026-12-02.pdf) |
+| 2026-12-01 | 24.00 h observed, 5,750 polls, 4,882 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-01/README.md) | [PDF](pdf/arb/2026-12-01.pdf) |
 | 2026-11-30 | 24.33 h observed, 5,740 polls, 4,923 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-11-30/README.md) | [PDF](pdf/arb/2026-11-30.pdf) |
 | 2026-11-29 | 18.52 h observed, 4,252 polls, 3,659 candidates, 0 cleared costs, 0 would have fired; 205 chases; best -0.000008 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH. | [page](arb/2026-11-29/README.md) | [PDF](pdf/arb/2026-11-29.pdf) |
 | 2026-11-28 | 24.37 h observed, 5,745 polls, 5,198 candidates, 0 cleared costs, 0 would have fired; 278 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-11-28/README.md) | [PDF](pdf/arb/2026-11-28.pdf) |

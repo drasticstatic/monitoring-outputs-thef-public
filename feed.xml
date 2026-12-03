@@ -3,14 +3,21 @@
   <title>The lab&#x27;s observers (public, in costume)</title>
   <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml</id>
   <link rel="self" href="https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml"/>
-  <updated>2026-12-02T05:03:39.577000+00:00</updated>
+  <updated>2026-12-03T05:03:47.936000+00:00</updated>
   <author><name>The lab's observers</name></author>
+  <entry>
+    <title>Arbitrage, 2026-12-02</title>
+    <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-02/README.md</id>
+    <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-02/README.md"/>
+    <updated>2026-12-03T05:03:47.936000+00:00</updated>
+    <summary>24.03 h observed, 5,713 polls, 4,801 candidates, 0 cleared costs, 0 would have fired; 265 chases; best -0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.</summary>
+  </entry>
   <entry>
     <title>Arbitrage, 2026-12-01</title>
     <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-01/README.md</id>
     <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-01/README.md"/>
-    <updated>2026-12-02T05:03:39.577000+00:00</updated>
-    <summary>24.00 h observed, 5,730 polls, 4,869 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</summary>
+    <updated>2026-12-03T05:03:45.965000+00:00</updated>
+    <summary>24.00 h observed, 5,750 polls, 4,882 candidates, 0 cleared costs, 0 would have fired; 271 chases; best -0.000006 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</summary>
   </entry>
   <entry>
     <title>Arbitrage, 2026-11-30</title>
