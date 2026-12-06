@@ -2,16 +2,37 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-12-05",
+      "partial": false,
+      "generatedAt": "2026-12-06T05:04:34.536Z",
+      "line": "24.83 h observed, 5,736 polls, 7,188 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH.",
+      "page": "arb/2026-12-05/README.md",
+      "pdf": "pdf/arb/2026-12-05.pdf",
+      "stats": {
+        "observedHours": 24.83,
+        "polls": 5736,
+        "candidates": 7188,
+        "cleared": 5,
+        "wouldFire": 1,
+        "chases": 288,
+        "studyObservedHours": 978.9,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 5, 23:59 ET",
+        "block": 530674718
+      },
+      "bytes": 9587
+    },
+    {
       "date": "2026-12-04",
       "partial": false,
-      "generatedAt": "2026-12-05T05:04:42.097Z",
-      "line": "24.01 h observed, 5,431 polls, 6,755 candidates, 12 cleared costs, 4 would have fired; 278 chases; best +0.001598 ETH on brisk-umbral-bison Rowan Cross→Opal Cross at 0.1 ETH.",
+      "generatedAt": "2026-12-06T05:04:34.067Z",
+      "line": "24.01 h observed, 5,451 polls, 6,777 candidates, 12 cleared costs, 4 would have fired; 278 chases; best +0.001598 ETH on brisk-umbral-bison Rowan Cross→Opal Cross at 0.1 ETH.",
       "page": "arb/2026-12-04/README.md",
       "pdf": "pdf/arb/2026-12-04.pdf",
       "stats": {
         "observedHours": 24.01,
-        "polls": 5431,
-        "candidates": 6755,
+        "polls": 5451,
+        "candidates": 6777,
         "cleared": 12,
         "wouldFire": 4,
         "chases": 278,
@@ -863,5 +884,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-12-05T05:04:42.103Z"
+  "updatedAt": "2026-12-06T05:04:34.543Z"
 }
