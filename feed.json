@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-06T05:04:34.536000+00:00",
+ "updatedAt": "2026-12-07T05:04:07.626000+00:00",
  "freshness": {
   "state": "current",
   "hoursSinceNewestPage": 0.0,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 42,
-  "observedHours": 978.89,
-  "polls": 226071,
-  "candidates": 199011,
+  "days": 43,
+  "observedHours": 1007.84,
+  "polls": 231826,
+  "candidates": 205385,
   "clearedCosts": 38,
   "wouldHaveFired": 8,
-  "chases": 10163
+  "chases": 10451
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-05",
-   "heartbeat": "Dec 5, 23:59 ET"
+   "latest": "2026-12-06",
+   "heartbeat": "Dec 6, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-06",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "28.95 h observed, 5,736 polls, 6,349 candidates, 0 cleared costs, 0 would have fired; 288 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.",
+   "stats": {
+    "observedHours": 28.95,
+    "polls": 5736,
+    "candidates": 6349,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 288,
+    "studyObservedHours": 1007.85,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 6, 23:59 ET",
+    "block": 531001019
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-06/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-06.pdf"
+  },
+  {
    "date": "2026-12-05",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.83 h observed, 5,736 polls, 7,188 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH.",
+   "line": "24.83 h observed, 5,755 polls, 7,213 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH.",
    "stats": {
     "observedHours": 24.83,
-    "polls": 5736,
-    "candidates": 7188,
+    "polls": 5755,
+    "candidates": 7213,
     "cleared": 5,
     "wouldFire": 1,
     "chases": 288,

@@ -3,14 +3,21 @@
   <title>The lab&#x27;s observers (public, in costume)</title>
   <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml</id>
   <link rel="self" href="https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml"/>
-  <updated>2026-12-06T05:04:34.536000+00:00</updated>
+  <updated>2026-12-07T05:04:07.626000+00:00</updated>
   <author><name>The lab's observers</name></author>
+  <entry>
+    <title>Arbitrage, 2026-12-06</title>
+    <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-06/README.md</id>
+    <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-06/README.md"/>
+    <updated>2026-12-07T05:04:07.626000+00:00</updated>
+    <summary>28.95 h observed, 5,736 polls, 6,349 candidates, 0 cleared costs, 0 would have fired; 288 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH.</summary>
+  </entry>
   <entry>
     <title>Arbitrage, 2026-12-05</title>
     <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-05/README.md</id>
     <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-05/README.md"/>
-    <updated>2026-12-06T05:04:34.536000+00:00</updated>
-    <summary>24.83 h observed, 5,736 polls, 7,188 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH.</summary>
+    <updated>2026-12-07T05:04:07.057000+00:00</updated>
+    <summary>24.83 h observed, 5,755 polls, 7,213 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH.</summary>
   </entry>
   <entry>
     <title>Arbitrage, 2026-12-04</title>
