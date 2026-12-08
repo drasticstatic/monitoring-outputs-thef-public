@@ -6,10 +6,10 @@
 
 | Lane | State | Last heard |
 |---|---|---|
-| Arbitrage (DEX edge study) | current: page for 2026-12-06 | Dec 6, 23:59 ET |
+| Arbitrage (DEX edge study) | current: page for 2026-12-07 | Dec 7, 23:59 ET |
 | Perps listener | not started | not started |
 
-**So far:** 43 full days, 1,007.8 hours observed, 231,826 polls, 205,385 candidates, 38 cleared costs, **8 would have fired**, 10,451 chases.
+**So far:** 44 full days, 1,031.8 hours observed, 237,579 polls, 211,947 candidates, 39 cleared costs, **8 would have fired**, 10,738 chases.
 
 ## Following along
 
@@ -21,7 +21,8 @@
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
-| 2026-12-06 | 28.95 h observed, 5,736 polls, 6,349 candidates, 0 cleared costs, 0 would have fired; 288 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-06/README.md) | [PDF](pdf/arb/2026-12-06.pdf) |
+| 2026-12-07 | 24.00 h observed, 5,733 polls, 6,542 candidates, 1 cleared costs, 0 would have fired; 287 chases; best +0.000010 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-07/README.md) | [PDF](pdf/arb/2026-12-07.pdf) |
+| 2026-12-06 | 28.95 h observed, 5,756 polls, 6,369 candidates, 0 cleared costs, 0 would have fired; 288 chases; best -0.000005 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-06/README.md) | [PDF](pdf/arb/2026-12-06.pdf) |
 | 2026-12-05 | 24.83 h observed, 5,755 polls, 7,213 candidates, 5 cleared costs, 1 would have fired; 288 chases; best +0.000597 ETH on curious-umbral-gecko Juniper→Rowan Cross at 0.1 ETH. | [page](arb/2026-12-05/README.md) | [PDF](pdf/arb/2026-12-05.pdf) |
 | 2026-12-04 | 24.01 h observed, 5,451 polls, 6,777 candidates, 12 cleared costs, 4 would have fired; 278 chases; best +0.001598 ETH on brisk-umbral-bison Rowan Cross→Opal Cross at 0.1 ETH. | [page](arb/2026-12-04/README.md) | [PDF](pdf/arb/2026-12-04.pdf) |
 | 2026-12-03 | 28.39 h observed, 5,696 polls, 6,798 candidates, 3 cleared costs, 0 would have fired; 287 chases; best +0.000008 ETH on curious-umbral-gecko Rowan Quay→Juniper at 0.01 ETH. | [page](arb/2026-12-03/README.md) | [PDF](pdf/arb/2026-12-03.pdf) |
