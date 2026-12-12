@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-10T06:06:22.945000+00:00",
+ "updatedAt": "2026-12-11T06:16:49.494000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.1,
+  "hoursSinceNewestPage": 22.9,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 46,
-  "observedHours": 1080.7,
-  "polls": 249091,
-  "candidates": 224588,
-  "clearedCosts": 40,
+  "days": 47,
+  "observedHours": 1105.25,
+  "polls": 254836,
+  "candidates": 230475,
+  "clearedCosts": 41,
   "wouldHaveFired": 8,
-  "chases": 11311
+  "chases": 11599
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-09",
-   "heartbeat": "Dec 9, 23:59 ET"
+   "latest": "2026-12-10",
+   "heartbeat": "Dec 10, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-10",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.55 h observed, 5,725 polls, 5,865 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000029 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.55,
+    "polls": 5725,
+    "candidates": 5865,
+    "cleared": 1,
+    "wouldFire": 0,
+    "chases": 288,
+    "studyObservedHours": 1105.25,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 10, 23:59 ET",
+    "block": 532257125
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-10/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-10.pdf"
+  },
+  {
    "date": "2026-12-09",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.53 h observed, 5,737 polls, 6,420 candidates, 1 cleared costs, 0 would have fired; 286 chases; best +0.000045 ETH on brisk-umbral-bison Opal Cross→Rowan Cross at 0.1 ETH.",
+   "line": "24.53 h observed, 5,757 polls, 6,442 candidates, 1 cleared costs, 0 would have fired; 286 chases; best +0.000045 ETH on brisk-umbral-bison Opal Cross→Rowan Cross at 0.1 ETH.",
    "stats": {
     "observedHours": 24.53,
-    "polls": 5737,
-    "candidates": 6420,
+    "polls": 5757,
+    "candidates": 6442,
     "cleared": 1,
     "wouldFire": 0,
     "chases": 286,
