@@ -8,7 +8,7 @@
 
 </div>
 
-> **The day in one line.** 24.55 h observed, 5,725 polls, 5,865 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000029 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.
+> **The day in one line.** 24.55 h observed, 5,745 polls, 5,881 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000029 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH.
 
 The study is monitor-only: it prices venues, quotes round trips with static calls and writes down what it saw. It holds no wallet and sends no transaction. Funding is decided by Christopher after the observed week, not by this page.
 
@@ -17,8 +17,8 @@ The study is monitor-only: it prices venues, quotes round trips with static call
 | Reading | Value |
 |---|---|
 | Observed today | **24.55 h** (distinct poll stamps; a gap over 2 h is not observed time) |
-| First to last poll | 23.91 h |
-| Polls · pair samples | 5,725 · 97,324 |
+| First to last poll | 24.00 h |
+| Polls · pair samples | 5,745 · 97,664 |
 | Pairs watched · pools priced | 17 · 81 |
 | Study to date (observed) | **1,105.25 h** of 168 h (657.9%) |
 | Study to date (calendar, to the last poll) | 1,111.25 h |
@@ -30,7 +30,7 @@ A candidate is a poll whose executable spread after pool fees reached the floor 
 
 | Candidates | Simulated | Cleared costs | Would have fired | Quote errors | Cleared net total | Gas, median |
 |---:|---:|---:|---:|---:|---:|---:|
-| 5,865 | 5,865 | 1 | **0** | 0 | +0.000029 ETH | 0.00001201 ETH |
+| 5,881 | 5,881 | 1 | **0** | 0 | +0.000029 ETH | 0.00001201 ETH |
 
 **Best routes of the day** (the five highest net results):
 
@@ -48,23 +48,23 @@ Spreads are gross between the cheapest and dearest venue each poll; "net" subtra
 
 | Pair | Samples | Median | p95 | Max | Median net | Max net | ≥ floor | ≥ threshold |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| steady-lunar-wombat | 5,725 | 0.9390% | 1.8692% | 2.5078% | +0.0565% | +1.4578% | 3,732 | 1,824 |
-| witty-glacial-pangolin | 5,725 | 0.0793% | 1.2007% | 1.7143% | -0.0337% | +1.3643% | 2,111 | 899 |
-| curious-oblique-egret | 5,725 | 0.2229% | 0.5791% | 1.1766% | +0.1890% | +0.9745% | 5,673 | 1,765 |
-| sly-prismatic-newt | 5,725 | 0.1708% | 1.2451% | 1.7298% | -0.1848% | +0.6798% | 757 | 87 |
-| nimble-woolly-zebra | 5,725 | 0.1043% | 0.2446% | 0.3779% | +0.0259% | +0.2987% | 3,729 | 0 |
-| curious-umbral-gecko | 5,725 | 0.0585% | 0.1330% | 1.0215% | +0.0370% | +0.2672% | 5,207 | 0 |
-| steady-electric-quokka | 5,725 | 0.1139% | 0.3394% | 0.5043% | -0.1983% | +0.1543% | 889 | 0 |
-| plucky-hollow-walrus | 5,725 | 0.0241% | 0.0877% | 1.0665% | -0.0024% | +0.1007% | 2,503 | 0 |
-| lucky-glacial-urchin | 5,725 | 0.0408% | 0.3008% | 0.4573% | -0.0601% | +0.0740% | 271 | 0 |
-| lucky-crystalline-narwhal | 5,725 | 0.0254% | 1.1557% | 1.3627% | -0.0550% | +0.0675% | 36 | 0 |
-| brisk-umbral-bison | 5,725 | 0.0258% | 0.3114% | 0.4402% | -0.0860% | +0.0026% | 2 | 0 |
-| witty-tangerine-walrus | 5,725 | 0.0017% | 0.0075% | 0.0128% | -0.0081% | +0.0000% | 73 | 0 |
-| bold-nebulous-dingo | 5,724 | 0.0829% | 0.2820% | 0.4866% | +0.0000% | +0.0000% | 5,724 | 0 |
-| curious-lunar-otter | 5,725 | 0.0053% | 0.0072% | 0.0088% | -0.0098% | -0.0075% | 0 | 0 |
-| wry-marbled-puffin | 5,725 | 0.4793% | 0.9410% | 1.2559% | -0.5605% | -0.0441% | 0 | 0 |
-| sly-saffron-ocelot | 5,725 | 0.1483% | 0.2935% | 0.4811% | -0.4256% | -0.1021% | 0 | 0 |
-| vivid-cobalt-marmot | 5,725 | 0.4190% | 0.7373% | 0.8189% | -0.8810% | -0.4811% | 0 | 0 |
+| steady-lunar-wombat | 5,745 | 0.9390% | 1.8692% | 2.5078% | +0.0562% | +1.4578% | 3,732 | 1,824 |
+| witty-glacial-pangolin | 5,745 | 0.0796% | 1.2007% | 1.7143% | -0.0331% | +1.3643% | 2,131 | 899 |
+| curious-oblique-egret | 5,745 | 0.2229% | 0.5791% | 1.1766% | +0.1877% | +0.9745% | 5,693 | 1,765 |
+| sly-prismatic-newt | 5,745 | 0.1699% | 1.2451% | 1.7298% | -0.1848% | +0.6798% | 757 | 87 |
+| nimble-woolly-zebra | 5,745 | 0.1043% | 0.2446% | 0.3779% | +0.0259% | +0.2987% | 3,738 | 0 |
+| curious-umbral-gecko | 5,745 | 0.0585% | 0.1330% | 1.0215% | +0.0371% | +0.2672% | 5,226 | 0 |
+| steady-electric-quokka | 5,745 | 0.1139% | 0.3394% | 0.5043% | -0.1983% | +0.1543% | 909 | 0 |
+| plucky-hollow-walrus | 5,745 | 0.0241% | 0.0877% | 1.0665% | -0.0024% | +0.1007% | 2,509 | 0 |
+| lucky-glacial-urchin | 5,745 | 0.0408% | 0.3008% | 0.4573% | -0.0601% | +0.0740% | 271 | 0 |
+| lucky-crystalline-narwhal | 5,745 | 0.0255% | 1.1556% | 1.3627% | -0.0551% | +0.0675% | 36 | 0 |
+| brisk-umbral-bison | 5,745 | 0.0257% | 0.3114% | 0.4402% | -0.0861% | +0.0026% | 2 | 0 |
+| witty-tangerine-walrus | 5,745 | 0.0017% | 0.0075% | 0.0128% | -0.0079% | +0.0000% | 73 | 0 |
+| bold-nebulous-dingo | 5,744 | 0.0829% | 0.2820% | 0.4866% | +0.0000% | +0.0000% | 5,744 | 0 |
+| curious-lunar-otter | 5,745 | 0.0053% | 0.0072% | 0.0088% | -0.0098% | -0.0075% | 0 | 0 |
+| wry-marbled-puffin | 5,745 | 0.4793% | 0.9410% | 1.2559% | -0.5605% | -0.0441% | 0 | 0 |
+| sly-saffron-ocelot | 5,745 | 0.1483% | 0.2935% | 0.4811% | -0.4256% | -0.1021% | 0 | 0 |
+| vivid-cobalt-marmot | 5,745 | 0.4164% | 0.7373% | 0.8189% | -0.8836% | -0.4811% | 0 | 0 |
 
 ## Chases and lifetimes
 
@@ -120,7 +120,7 @@ Four scouts read public sources only (last run 23:05 ET):
 - **Intents.** Across pays a filler +0.010% to +0.091% per fill on the five corridors, settling in 1–900 s; OpalX has 0 open orders on Arbitrum right now. A filler's edge is capital turned over quickly at a thin fee, not a spread.
 - **Rates.** Pendle sUSDai 2027-02-25 pays 11.67% fixed against 7.16% variable (+4.50 pts, $2,876,612 deep); Aave Lemur supplies 3.06%, borrows 4.08%; best basis carry ETH: funding 1.37% − Lemur 3.06% = -1.69 pts.
 - **TON.** 47 Heron pools above $50,000 on two DEXes (51,487 Slate and 52,340 Umber listed), 3 pairs priced on two or more venues, 3 apart after fees — best vivid-cobalt-tapir +4.630% with a $42,956 thin leg. Heron ≈ $0.740.
-- **Tokenised treasuries.** 4 of 8 tokenised treasuries have pools above $25,000; widest dispersion Falcon: 6 pools from $0.99433 to $1.01387 (+1.97%), deepest on eth at $1.01387. Issuer NAV feeds are the next adapter; until then the deepest pool is the reference.
+- **Tokenised treasuries.** 4 of 8 tokenised treasuries have pools above $25,000; widest dispersion USDM: 6 pools from $0.99433 to $1.01387 (+1.97%), deepest on eth at $1.01387. Issuer NAV feeds are the next adapter; until then the deepest pool is the reference.
 
 ## The wire
 
@@ -136,4 +136,4 @@ Round trips from this machine at 00:58 ET; head lag in blocks against the freshe
 
 ---
 
-<sub>Costume: pairs and venues wear stage names (a house per exchange, a ward per fee tier); depths are scaled by a secret factor per pair. Counts, spreads, gas, hours and outcomes are the real study. Written Dec 11, 01:16 ET by the arbitrage lane's nightly report; the PDF beside it is rendered by this repository's workflow. Index: [https://drasticstatic.github.io/monitoring-outputs-thef-public/](https://drasticstatic.github.io/monitoring-outputs-thef-public/) · live dashboard: [https://drasticstatic.github.io/trading-bot-arbitrage-public/](https://drasticstatic.github.io/trading-bot-arbitrage-public/).</sub>
+<sub>Costume: pairs and venues wear stage names (a house per exchange, a ward per fee tier); depths are scaled by a secret factor per pair. Counts, spreads, gas, hours and outcomes are the real study. Written Dec 12, 01:14 ET by the arbitrage lane's nightly report; the PDF beside it is rendered by this repository's workflow. Index: [https://drasticstatic.github.io/monitoring-outputs-thef-public/](https://drasticstatic.github.io/monitoring-outputs-thef-public/) · live dashboard: [https://drasticstatic.github.io/trading-bot-arbitrage-public/](https://drasticstatic.github.io/trading-bot-arbitrage-public/).</sub>
