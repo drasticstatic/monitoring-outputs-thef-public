@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-13T06:09:57.406000+00:00",
+ "updatedAt": "2026-12-14T06:10:03.762000+00:00",
  "freshness": {
   "state": "current",
   "hoursSinceNewestPage": 23.1,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 49,
-  "observedHours": 1154.29,
-  "polls": 266334,
-  "candidates": 242142,
-  "clearedCosts": 41,
+  "days": 50,
+  "observedHours": 1178.69,
+  "polls": 272088,
+  "candidates": 247956,
+  "clearedCosts": 42,
   "wouldHaveFired": 8,
-  "chases": 12171
+  "chases": 12454
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-12",
-   "heartbeat": "Dec 12, 23:59 ET"
+   "latest": "2026-12-13",
+   "heartbeat": "Dec 13, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-13",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.40 h observed, 5,735 polls, 5,796 candidates, 1 cleared costs, 0 would have fired; 283 chases; best +0.000010 ETH on curious-umbral-gecko Opal Cross→Juniper at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.4,
+    "polls": 5735,
+    "candidates": 5796,
+    "cleared": 1,
+    "wouldFire": 0,
+    "chases": 283,
+    "studyObservedHours": 1178.69,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 13, 23:59 ET",
+    "block": 533140667
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-13/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-13.pdf"
+  },
+  {
    "date": "2026-12-12",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.51 h observed, 5,733 polls, 5,546 candidates, 0 cleared costs, 0 would have fired; 286 chases; best -0.000005 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.",
+   "line": "24.51 h observed, 5,752 polls, 5,564 candidates, 0 cleared costs, 0 would have fired; 286 chases; best -0.000005 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.",
    "stats": {
     "observedHours": 24.51,
-    "polls": 5733,
-    "candidates": 5546,
+    "polls": 5752,
+    "candidates": 5564,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 286,
