@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-15T06:08:42.683000+00:00",
+ "updatedAt": "2026-12-16T06:02:13.726000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.1,
+  "hoursSinceNewestPage": 23.2,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 51,
-  "observedHours": 1203.15,
-  "polls": 277720,
-  "candidates": 253595,
+  "days": 52,
+  "observedHours": 1227.68,
+  "polls": 283472,
+  "candidates": 259634,
   "clearedCosts": 43,
   "wouldHaveFired": 8,
-  "chases": 12738
+  "chases": 13025
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-14",
-   "heartbeat": "Dec 14, 23:59 ET"
+   "latest": "2026-12-15",
+   "heartbeat": "Dec 15, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-15",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.53 h observed, 5,733 polls, 6,024 candidates, 0 cleared costs, 0 would have fired; 287 chases; best -0.000006 ETH on lucky-glacial-urchin Juniper→Rowan Cross at 0.01 ETH.",
+   "stats": {
+    "observedHours": 24.53,
+    "polls": 5733,
+    "candidates": 6024,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 287,
+    "studyObservedHours": 1227.68,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 15, 23:59 ET",
+    "block": 533746297
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-15/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-15.pdf"
+  },
+  {
    "date": "2026-12-14",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.46 h observed, 5,612 polls, 5,625 candidates, 1 cleared costs, 0 would have fired; 284 chases; best +0.000045 ETH on plucky-hollow-walrus Rowan Quay→Opal Hill at 0.1 ETH.",
+   "line": "24.46 h observed, 5,631 polls, 5,640 candidates, 1 cleared costs, 0 would have fired; 284 chases; best +0.000045 ETH on plucky-hollow-walrus Rowan Quay→Opal Hill at 0.1 ETH.",
    "stats": {
     "observedHours": 24.46,
-    "polls": 5612,
-    "candidates": 5625,
+    "polls": 5631,
+    "candidates": 5640,
     "cleared": 1,
     "wouldFire": 0,
     "chases": 284,

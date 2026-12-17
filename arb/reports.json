@@ -2,16 +2,37 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-12-15",
+      "partial": false,
+      "generatedAt": "2026-12-16T06:02:13.726Z",
+      "line": "24.53 h observed, 5,733 polls, 6,024 candidates, 0 cleared costs, 0 would have fired; 287 chases; best -0.000006 ETH on lucky-glacial-urchin Juniper→Rowan Cross at 0.01 ETH.",
+      "page": "arb/2026-12-15/README.md",
+      "pdf": "pdf/arb/2026-12-15.pdf",
+      "stats": {
+        "observedHours": 24.53,
+        "polls": 5733,
+        "candidates": 6024,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 287,
+        "studyObservedHours": 1227.68,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 15, 23:59 ET",
+        "block": 533746297
+      },
+      "bytes": 9342
+    },
+    {
       "date": "2026-12-14",
       "partial": false,
-      "generatedAt": "2026-12-15T06:08:42.683Z",
-      "line": "24.46 h observed, 5,612 polls, 5,625 candidates, 1 cleared costs, 0 would have fired; 284 chases; best +0.000045 ETH on plucky-hollow-walrus Rowan Quay→Opal Hill at 0.1 ETH.",
+      "generatedAt": "2026-12-16T06:02:13.333Z",
+      "line": "24.46 h observed, 5,631 polls, 5,640 candidates, 1 cleared costs, 0 would have fired; 284 chases; best +0.000045 ETH on plucky-hollow-walrus Rowan Quay→Opal Hill at 0.1 ETH.",
       "page": "arb/2026-12-14/README.md",
       "pdf": "pdf/arb/2026-12-14.pdf",
       "stats": {
         "observedHours": 24.46,
-        "polls": 5612,
-        "candidates": 5625,
+        "polls": 5631,
+        "candidates": 5640,
         "cleared": 1,
         "wouldFire": 0,
         "chases": 284,
@@ -1073,5 +1094,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-12-15T06:08:42.689Z"
+  "updatedAt": "2026-12-16T06:02:13.731Z"
 }
