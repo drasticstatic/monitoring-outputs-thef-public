@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-18T06:13:48.411000+00:00",
+ "updatedAt": "2026-12-20T06:14:09.142000+00:00",
  "freshness": {
-  "state": "STALE",
-  "hoursSinceNewestPage": 47.0,
+  "state": "current",
+  "hoursSinceNewestPage": 23.0,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 54,
-  "observedHours": 1276.86,
-  "polls": 294976,
-  "candidates": 271297,
-  "clearedCosts": 44,
+  "days": 56,
+  "observedHours": 1315.15,
+  "polls": 303987,
+  "candidates": 279839,
+  "clearedCosts": 47,
   "wouldHaveFired": 8,
-  "chases": 13600
+  "chases": 14048
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-17",
-   "heartbeat": "Dec 17, 23:59 ET"
+   "latest": "2026-12-19",
+   "heartbeat": "Dec 19, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -27,6 +27,46 @@
   }
  },
  "entries": [
+  {
+   "date": "2026-12-19",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "14.00 h observed, 3,265 polls, 3,337 candidates, 0 cleared costs, 0 would have fired; 162 chases; best -0.000003 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.01 ETH.",
+   "stats": {
+    "observedHours": 14,
+    "polls": 3265,
+    "candidates": 3337,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 162,
+    "studyObservedHours": 1315.16,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 19, 23:59 ET",
+    "block": 534973450
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-19/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-19.pdf"
+  },
+  {
+   "date": "2026-12-18",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.29 h observed, 5,746 polls, 5,205 candidates, 3 cleared costs, 0 would have fired; 286 chases; best +0.000105 ETH on brisk-umbral-bison Opal Cross→Opal Row at 0.1 ETH.",
+   "stats": {
+    "observedHours": 24.29,
+    "polls": 5746,
+    "candidates": 5205,
+    "cleared": 3,
+    "wouldFire": 0,
+    "chases": 286,
+    "studyObservedHours": 1301.16,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 18, 23:57 ET",
+    "block": 534677341
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-18/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-18.pdf"
+  },
   {
    "date": "2026-12-17",
    "lane": "arbitrage",

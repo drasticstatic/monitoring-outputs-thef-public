@@ -4,6 +4,8 @@ One page per study day, written nightly by the arbitrage observer in costume (pa
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
+| 2026-12-19 | 14.00 h observed, 3,265 polls, 3,337 candidates, 0 cleared costs, 0 would have fired; 162 chases; best -0.000003 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.01 ETH. | [README](2026-12-19/README.md) | [PDF](../pdf/arb/2026-12-19.pdf) |
+| 2026-12-18 | 24.29 h observed, 5,746 polls, 5,205 candidates, 3 cleared costs, 0 would have fired; 286 chases; best +0.000105 ETH on brisk-umbral-bison Opal Cross→Opal Row at 0.1 ETH. | [README](2026-12-18/README.md) | [PDF](../pdf/arb/2026-12-18.pdf) |
 | 2026-12-17 | 24.60 h observed, 5,731 polls, 5,785 candidates, 0 cleared costs, 0 would have fired; 287 chases; best -0.000001 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH. | [README](2026-12-17/README.md) | [PDF](../pdf/arb/2026-12-17.pdf) |
 | 2026-12-16 | 24.58 h observed, 5,753 polls, 5,860 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000000 ETH on plucky-hollow-walrus Rowan Cross→Rowan Quay at 0.1 ETH. | [README](2026-12-16/README.md) | [PDF](../pdf/arb/2026-12-16.pdf) |
 | 2026-12-15 | 24.53 h observed, 5,753 polls, 6,042 candidates, 0 cleared costs, 0 would have fired; 287 chases; best -0.000006 ETH on lucky-glacial-urchin Juniper→Rowan Cross at 0.01 ETH. | [README](2026-12-15/README.md) | [PDF](../pdf/arb/2026-12-15.pdf) |
@@ -59,4 +61,4 @@ One page per study day, written nightly by the arbitrage observer in costume (pa
 | 2026-10-26 | 24.16 h observed, 5,704 polls, 3,289 candidates, 0 cleared costs, 0 would have fired; 97 chases; best -0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH. | [README](2026-10-26/README.md) | [PDF](../pdf/arb/2026-10-26.pdf) |
 | 2026-10-25 | 6.24 h observed, 1,481 polls, 432 candidates, 0 cleared costs, 0 would have fired; 0 chases; best -0.000008 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.05 ETH. | [README](2026-10-25/README.md) | [PDF](../pdf/arb/2026-10-25.pdf) |
 
-<sub>Index rewritten Dec 18, 01:13 ET. Machine-readable: [`reports.json`](reports.json).</sub>
+<sub>Index rewritten Dec 20, 01:14 ET. Machine-readable: [`reports.json`](reports.json).</sub>

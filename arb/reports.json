@@ -2,6 +2,48 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-12-19",
+      "partial": false,
+      "generatedAt": "2026-12-20T06:14:09.142Z",
+      "line": "14.00 h observed, 3,265 polls, 3,337 candidates, 0 cleared costs, 0 would have fired; 162 chases; best -0.000003 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.01 ETH.",
+      "page": "arb/2026-12-19/README.md",
+      "pdf": "pdf/arb/2026-12-19.pdf",
+      "stats": {
+        "observedHours": 14,
+        "polls": 3265,
+        "candidates": 3337,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 162,
+        "studyObservedHours": 1315.16,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 19, 23:59 ET",
+        "block": 534973450
+      },
+      "bytes": 8889
+    },
+    {
+      "date": "2026-12-18",
+      "partial": false,
+      "generatedAt": "2026-12-20T06:14:08.905Z",
+      "line": "24.29 h observed, 5,746 polls, 5,205 candidates, 3 cleared costs, 0 would have fired; 286 chases; best +0.000105 ETH on brisk-umbral-bison Opal Cross→Opal Row at 0.1 ETH.",
+      "page": "arb/2026-12-18/README.md",
+      "pdf": "pdf/arb/2026-12-18.pdf",
+      "stats": {
+        "observedHours": 24.29,
+        "polls": 5746,
+        "candidates": 5205,
+        "cleared": 3,
+        "wouldFire": 0,
+        "chases": 286,
+        "studyObservedHours": 1301.16,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 18, 23:57 ET",
+        "block": 534677341
+      },
+      "bytes": 9372
+    },
+    {
       "date": "2026-12-17",
       "partial": false,
       "generatedAt": "2026-12-18T06:13:48.411Z",
@@ -1136,5 +1178,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-12-18T06:13:48.416Z"
+  "updatedAt": "2026-12-20T06:14:09.148Z"
 }
