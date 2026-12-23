@@ -6,10 +6,10 @@
 
 | Lane | State | Last heard |
 |---|---|---|
-| Arbitrage (DEX edge study) | current: page for 2026-12-20 | Dec 20, 23:59 ET |
+| Arbitrage (DEX edge study) | current: page for 2026-12-21 | Dec 21, 23:59 ET |
 | Perps listener | not started | not started |
 
-**So far:** 57 full days, 1,339.7 hours observed, 309,735 polls, 284,837 candidates, 49 cleared costs, **8 would have fired**, 14,321 chases.
+**So far:** 58 full days, 1,361.0 hours observed, 314,742 polls, 289,351 candidates, 49 cleared costs, **8 would have fired**, 14,567 chases.
 
 ## Following along
 
@@ -21,7 +21,8 @@
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
-| 2026-12-20 | 24.55 h observed, 5,728 polls, 4,972 candidates, 2 cleared costs, 0 would have fired; 273 chases; best +0.000057 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.1 ETH. | [page](arb/2026-12-20/README.md) | [PDF](pdf/arb/2026-12-20.pdf) |
+| 2026-12-21 | 21.29 h observed, 4,987 polls, 4,499 candidates, 0 cleared costs, 0 would have fired; 246 chases; best -0.000004 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.05 ETH. | [page](arb/2026-12-21/README.md) | [PDF](pdf/arb/2026-12-21.pdf) |
+| 2026-12-20 | 24.55 h observed, 5,748 polls, 4,987 candidates, 2 cleared costs, 0 would have fired; 273 chases; best +0.000057 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.1 ETH. | [page](arb/2026-12-20/README.md) | [PDF](pdf/arb/2026-12-20.pdf) |
 | 2026-12-19 | 14.00 h observed, 3,285 polls, 3,363 candidates, 0 cleared costs, 0 would have fired; 162 chases; best -0.000003 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.01 ETH. | [page](arb/2026-12-19/README.md) | [PDF](pdf/arb/2026-12-19.pdf) |
 | 2026-12-18 | 24.29 h observed, 5,746 polls, 5,205 candidates, 3 cleared costs, 0 would have fired; 286 chases; best +0.000105 ETH on brisk-umbral-bison Opal Cross→Opal Row at 0.1 ETH. | [page](arb/2026-12-18/README.md) | [PDF](pdf/arb/2026-12-18.pdf) |
 | 2026-12-17 | 24.60 h observed, 5,731 polls, 5,785 candidates, 0 cleared costs, 0 would have fired; 287 chases; best -0.000001 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH. | [page](arb/2026-12-17/README.md) | [PDF](pdf/arb/2026-12-17.pdf) |

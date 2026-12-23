@@ -8,7 +8,7 @@
 
 </div>
 
-> **The day in one line.** 24.55 h observed, 5,728 polls, 4,972 candidates, 2 cleared costs, 0 would have fired; 273 chases; best +0.000057 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.1 ETH.
+> **The day in one line.** 24.55 h observed, 5,748 polls, 4,987 candidates, 2 cleared costs, 0 would have fired; 273 chases; best +0.000057 ETH on plucky-hollow-walrus Rowan Quay→Juniper at 0.1 ETH.
 
 The study is monitor-only: it prices venues, quotes round trips with static calls and writes down what it saw. It holds no wallet and sends no transaction. Funding is decided by Christopher after the observed week, not by this page.
 
@@ -17,8 +17,8 @@ The study is monitor-only: it prices venues, quotes round trips with static call
 | Reading | Value |
 |---|---|
 | Observed today | **24.55 h** (distinct poll stamps; a gap over 2 h is not observed time) |
-| First to last poll | 23.91 h |
-| Polls · pair samples | 5,728 · 91,648 |
+| First to last poll | 24.00 h |
+| Polls · pair samples | 5,748 · 91,968 |
 | Pairs watched · pools priced | 16 · 79 |
 | Study to date (observed) | **1,339.70 h** of 168 h (797.4%) |
 | Study to date (calendar, to the last poll) | 1,351.25 h |
@@ -30,7 +30,7 @@ A candidate is a poll whose executable spread after pool fees reached the floor 
 
 | Candidates | Simulated | Cleared costs | Would have fired | Quote errors | Cleared net total | Gas, median |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4,972 | 4,972 | 2 | **0** | 0 | +0.000071 ETH | 0.00001201 ETH |
+| 4,987 | 4,987 | 2 | **0** | 0 | +0.000071 ETH | 0.00001201 ETH |
 
 **Best routes of the day** (the five highest net results):
 
@@ -48,22 +48,22 @@ Spreads are gross between the cheapest and dearest venue each poll; "net" subtra
 
 | Pair | Samples | Median | p95 | Max | Median net | Max net | ≥ floor | ≥ threshold |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| curious-oblique-egret | 5,728 | 0.1784% | 0.5252% | 1.3094% | +0.1579% | +1.2894% | 5,597 | 1,114 |
-| steady-lunar-wombat | 5,728 | 0.3396% | 1.8242% | 2.0305% | -0.0205% | +0.9805% | 2,353 | 1,401 |
-| witty-glacial-pangolin | 5,728 | 0.0693% | 0.5833% | 1.0831% | -0.0400% | +0.7331% | 2,055 | 121 |
-| sly-prismatic-newt | 5,728 | 0.5875% | 1.2944% | 1.9265% | -0.7125% | +0.6265% | 253 | 4 |
-| plucky-hollow-walrus | 5,728 | 0.0219% | 0.1020% | 1.3508% | -0.0019% | +0.3408% | 2,490 | 1 |
-| nimble-woolly-zebra | 5,728 | 0.0575% | 0.1777% | 0.3721% | -0.0200% | +0.2430% | 1,858 | 0 |
-| curious-umbral-gecko | 5,728 | 24.5389% | 117.9929% | 146.9694% | +0.0103% | +0.1435% | 4,248 | 0 |
-| steady-electric-quokka | 5,728 | 0.1742% | 0.3497% | 0.4902% | -0.1759% | +0.1402% | 580 | 0 |
-| lucky-glacial-urchin | 5,728 | 0.0784% | 0.2966% | 0.4288% | -0.0522% | +0.1051% | 757 | 0 |
-| wry-marbled-puffin | 5,728 | 0.1299% | 0.9713% | 1.2495% | -0.4034% | +0.0696% | 120 | 0 |
-| lucky-crystalline-narwhal | 5,728 | 0.0294% | 1.1701% | 1.3475% | -0.0558% | +0.0641% | 35 | 0 |
-| witty-tangerine-walrus | 5,728 | 0.0022% | 0.0099% | 0.0167% | -0.0062% | -0.0002% | 0 | 0 |
-| curious-lunar-otter | 5,728 | 0.0044% | 0.0066% | 0.0067% | -0.0106% | -0.0083% | 0 | 0 |
-| brisk-umbral-bison | 5,728 | 0.0218% | 0.0476% | 0.3004% | -0.0871% | -0.0272% | 0 | 0 |
-| sly-saffron-ocelot | 5,728 | 0.1089% | 0.3031% | 0.5432% | -0.4899% | -0.0540% | 0 | 0 |
-| vivid-cobalt-marmot | 5,728 | 0.5016% | 0.7904% | 0.8975% | -0.7984% | -0.4025% | 0 | 0 |
+| curious-oblique-egret | 5,748 | 0.1779% | 0.5227% | 1.3094% | +0.1576% | +1.2894% | 5,617 | 1,114 |
+| steady-lunar-wombat | 5,748 | 0.4992% | 1.8242% | 2.0305% | -0.0204% | +0.9805% | 2,373 | 1,421 |
+| witty-glacial-pangolin | 5,748 | 0.0693% | 0.5833% | 1.0831% | -0.0400% | +0.7331% | 2,055 | 121 |
+| sly-prismatic-newt | 5,748 | 0.5875% | 1.2944% | 1.9265% | -0.7125% | +0.6265% | 253 | 4 |
+| plucky-hollow-walrus | 5,748 | 0.0219% | 0.1020% | 1.3508% | -0.0019% | +0.3408% | 2,499 | 1 |
+| nimble-woolly-zebra | 5,748 | 0.0574% | 0.1777% | 0.3721% | -0.0201% | +0.2430% | 1,858 | 0 |
+| curious-umbral-gecko | 5,748 | 24.5400% | 117.9929% | 146.9694% | +0.0103% | +0.1435% | 4,266 | 0 |
+| steady-electric-quokka | 5,748 | 0.1742% | 0.3497% | 0.4902% | -0.1760% | +0.1402% | 580 | 0 |
+| lucky-glacial-urchin | 5,748 | 0.0784% | 0.2966% | 0.4288% | -0.0522% | +0.1051% | 757 | 0 |
+| wry-marbled-puffin | 5,748 | 0.1299% | 0.9713% | 1.2495% | -0.4036% | +0.0696% | 120 | 0 |
+| lucky-crystalline-narwhal | 5,748 | 0.0294% | 1.1699% | 1.3475% | -0.0558% | +0.0641% | 35 | 0 |
+| witty-tangerine-walrus | 5,748 | 0.0022% | 0.0099% | 0.0167% | -0.0062% | -0.0002% | 0 | 0 |
+| curious-lunar-otter | 5,748 | 0.0044% | 0.0066% | 0.0067% | -0.0106% | -0.0083% | 0 | 0 |
+| brisk-umbral-bison | 5,748 | 0.0218% | 0.0476% | 0.3004% | -0.0871% | -0.0272% | 0 | 0 |
+| sly-saffron-ocelot | 5,748 | 0.1089% | 0.3031% | 0.5432% | -0.4899% | -0.0540% | 0 | 0 |
+| vivid-cobalt-marmot | 5,748 | 0.5061% | 0.7904% | 0.8975% | -0.7939% | -0.4025% | 0 | 0 |
 
 ## Chases and lifetimes
 
@@ -135,4 +135,4 @@ Round trips from this machine at 01:04 ET; head lag in blocks against the freshe
 
 ---
 
-<sub>Costume: pairs and venues wear stage names (a house per exchange, a ward per fee tier); depths are scaled by a secret factor per pair. Counts, spreads, gas, hours and outcomes are the real study. Written Dec 21, 01:10 ET by the arbitrage lane's nightly report; the PDF beside it is rendered by this repository's workflow. Index: [https://drasticstatic.github.io/monitoring-outputs-thef-public/](https://drasticstatic.github.io/monitoring-outputs-thef-public/) · live dashboard: [https://drasticstatic.github.io/trading-bot-arbitrage-public/](https://drasticstatic.github.io/trading-bot-arbitrage-public/).</sub>
+<sub>Costume: pairs and venues wear stage names (a house per exchange, a ward per fee tier); depths are scaled by a secret factor per pair. Counts, spreads, gas, hours and outcomes are the real study. Written Dec 22, 01:11 ET by the arbitrage lane's nightly report; the PDF beside it is rendered by this repository's workflow. Index: [https://drasticstatic.github.io/monitoring-outputs-thef-public/](https://drasticstatic.github.io/monitoring-outputs-thef-public/) · live dashboard: [https://drasticstatic.github.io/trading-bot-arbitrage-public/](https://drasticstatic.github.io/trading-bot-arbitrage-public/).</sub>
