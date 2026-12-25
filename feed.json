@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-23T05:57:37.240000+00:00",
+ "updatedAt": "2026-12-24T06:05:48.719000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.3,
+  "hoursSinceNewestPage": 23.1,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 59,
-  "observedHours": 1385.43,
-  "polls": 320501,
-  "candidates": 295145,
+  "days": 60,
+  "observedHours": 1409.96,
+  "polls": 326260,
+  "candidates": 300141,
   "clearedCosts": 50,
   "wouldHaveFired": 8,
-  "chases": 14855
+  "chases": 15130
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-22",
-   "heartbeat": "Dec 22, 23:59 ET"
+   "latest": "2026-12-23",
+   "heartbeat": "Dec 23, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-23",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.53 h observed, 5,739 polls, 4,978 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.",
+   "stats": {
+    "observedHours": 24.53,
+    "polls": 5739,
+    "candidates": 4978,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 275,
+    "studyObservedHours": 1409.97,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 23, 23:59 ET",
+    "block": 536186049
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-23/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-23.pdf"
+  },
+  {
    "date": "2026-12-22",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.44 h observed, 5,740 polls, 5,774 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000004 ETH on plucky-hollow-walrus Rowan Cross→Juniper at 0.05 ETH.",
+   "line": "24.44 h observed, 5,760 polls, 5,792 candidates, 1 cleared costs, 0 would have fired; 288 chases; best +0.000004 ETH on plucky-hollow-walrus Rowan Cross→Juniper at 0.05 ETH.",
    "stats": {
     "observedHours": 24.44,
-    "polls": 5740,
-    "candidates": 5774,
+    "polls": 5760,
+    "candidates": 5792,
     "cleared": 1,
     "wouldFire": 0,
     "chases": 288,
