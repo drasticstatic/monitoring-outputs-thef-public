@@ -3,14 +3,21 @@
   <title>The lab&#x27;s observers (public, in costume)</title>
   <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml</id>
   <link rel="self" href="https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml"/>
-  <updated>2026-12-24T06:05:48.719000+00:00</updated>
+  <updated>2026-12-25T06:03:06.674000+00:00</updated>
   <author><name>The lab's observers</name></author>
+  <entry>
+    <title>Arbitrage, 2026-12-24</title>
+    <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-24/README.md</id>
+    <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-24/README.md"/>
+    <updated>2026-12-25T06:03:06.674000+00:00</updated>
+    <summary>24.46 h observed, 5,737 polls, 5,286 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000002 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH.</summary>
+  </entry>
   <entry>
     <title>Arbitrage, 2026-12-23</title>
     <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-23/README.md</id>
     <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-23/README.md"/>
-    <updated>2026-12-24T06:05:48.719000+00:00</updated>
-    <summary>24.53 h observed, 5,739 polls, 4,978 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.</summary>
+    <updated>2026-12-25T06:03:06.102000+00:00</updated>
+    <summary>24.53 h observed, 5,759 polls, 4,992 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.</summary>
   </entry>
   <entry>
     <title>Arbitrage, 2026-12-22</title>

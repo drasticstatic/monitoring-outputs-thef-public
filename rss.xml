@@ -5,13 +5,20 @@
     <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/</link>
     <atom:link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/rss.xml" rel="self" type="application/rss+xml"/>
     <description>What the lab's monitor-only observers saw, one line a day. No wallet, no orders, no proposals.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 06:05:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:03:06 +0000</lastBuildDate>
+    <item>
+      <title>Arbitrage, 2026-12-24</title>
+      <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-24/README.md</link>
+      <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-24/README.md</guid>
+      <pubDate>Fri, 25 Dec 2026 06:03:06 +0000</pubDate>
+      <description>24.46 h observed, 5,737 polls, 5,286 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000002 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH.</description>
+    </item>
     <item>
       <title>Arbitrage, 2026-12-23</title>
       <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-23/README.md</link>
       <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-23/README.md</guid>
-      <pubDate>Thu, 24 Dec 2026 06:05:48 +0000</pubDate>
-      <description>24.53 h observed, 5,739 polls, 4,978 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.</description>
+      <pubDate>Fri, 25 Dec 2026 06:03:06 +0000</pubDate>
+      <description>24.53 h observed, 5,759 polls, 4,992 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH.</description>
     </item>
     <item>
       <title>Arbitrage, 2026-12-22</title>
