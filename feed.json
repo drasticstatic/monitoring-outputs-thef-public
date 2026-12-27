@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-25T06:03:06.674000+00:00",
+ "updatedAt": "2026-12-26T06:03:34.109000+00:00",
  "freshness": {
   "state": "current",
   "hoursSinceNewestPage": 23.2,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 61,
-  "observedHours": 1434.42,
-  "polls": 332017,
-  "candidates": 305441,
+  "days": 62,
+  "observedHours": 1458.93,
+  "polls": 337772,
+  "candidates": 310791,
   "clearedCosts": 50,
   "wouldHaveFired": 8,
-  "chases": 15410
+  "chases": 15683
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-24",
-   "heartbeat": "Dec 24, 23:59 ET"
+   "latest": "2026-12-25",
+   "heartbeat": "Dec 25, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-25",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.51 h observed, 5,735 polls, 5,326 candidates, 0 cleared costs, 0 would have fired; 273 chases; best -0.000007 ETH on curious-oblique-egret Opal Cross→Juniper at 0.01 ETH.",
+   "stats": {
+    "observedHours": 24.51,
+    "polls": 5735,
+    "candidates": 5326,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 273,
+    "studyObservedHours": 1458.94,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 25, 23:59 ET",
+    "block": 536779948
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-25/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-25.pdf"
+  },
+  {
    "date": "2026-12-24",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.46 h observed, 5,737 polls, 5,286 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000002 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH.",
+   "line": "24.46 h observed, 5,757 polls, 5,310 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000002 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH.",
    "stats": {
     "observedHours": 24.46,
-    "polls": 5737,
-    "candidates": 5286,
+    "polls": 5757,
+    "candidates": 5310,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 280,
