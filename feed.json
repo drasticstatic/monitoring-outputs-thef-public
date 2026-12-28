@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-26T06:03:34.109000+00:00",
+ "updatedAt": "2026-12-27T06:08:35.556000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 23.2,
+  "hoursSinceNewestPage": 23.1,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 62,
-  "observedHours": 1458.93,
-  "polls": 337772,
-  "candidates": 310791,
+  "days": 63,
+  "observedHours": 1483.41,
+  "polls": 343531,
+  "candidates": 315686,
   "clearedCosts": 50,
   "wouldHaveFired": 8,
-  "chases": 15683
+  "chases": 15943
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-25",
-   "heartbeat": "Dec 25, 23:59 ET"
+   "latest": "2026-12-26",
+   "heartbeat": "Dec 26, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2026-12-26",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.48 h observed, 5,740 polls, 4,877 candidates, 0 cleared costs, 0 would have fired; 260 chases; best -0.000006 ETH on curious-umbral-gecko Rowan Quay→Opal Quay at 0.01 ETH.",
+   "stats": {
+    "observedHours": 24.48,
+    "polls": 5740,
+    "candidates": 4877,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 260,
+    "studyObservedHours": 1483.42,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 26, 23:59 ET",
+    "block": 537057765
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-26/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-26.pdf"
+  },
+  {
    "date": "2026-12-25",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.51 h observed, 5,735 polls, 5,326 candidates, 0 cleared costs, 0 would have fired; 273 chases; best -0.000007 ETH on curious-oblique-egret Opal Cross→Juniper at 0.01 ETH.",
+   "line": "24.51 h observed, 5,754 polls, 5,344 candidates, 0 cleared costs, 0 would have fired; 273 chases; best -0.000007 ETH on curious-oblique-egret Opal Cross→Juniper at 0.01 ETH.",
    "stats": {
     "observedHours": 24.51,
-    "polls": 5735,
-    "candidates": 5326,
+    "polls": 5754,
+    "candidates": 5344,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 273,
