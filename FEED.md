@@ -2,14 +2,16 @@
 
 *Written by `scripts/make-feed.py` with each night's pages. Monitor-only: these observers read prices and write down what they saw. They hold no wallet, propose nothing and place nothing.*
 
+> **STALE.** The newest page is 47 hours old and a new one is due every night. Something stopped; the numbers below are not today's.
+
 ## Right now
 
 | Lane | State | Last heard |
 |---|---|---|
-| Arbitrage (DEX edge study) | current: page for 2026-12-26 | Dec 26, 23:59 ET |
+| Arbitrage (DEX edge study) | STALE: page for 2026-12-27 | Dec 27, 23:59 ET |
 | Perps listener | not started | not started |
 
-**So far:** 63 full days, 1,483.4 hours observed, 343,531 polls, 315,686 candidates, 50 cleared costs, **8 would have fired**, 15,943 chases.
+**So far:** 64 full days, 1,507.9 hours observed, 349,287 polls, 320,666 candidates, 52 cleared costs, **9 would have fired**, 16,211 chases.
 
 ## Following along
 
@@ -21,7 +23,8 @@
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
-| 2026-12-26 | 24.48 h observed, 5,740 polls, 4,877 candidates, 0 cleared costs, 0 would have fired; 260 chases; best -0.000006 ETH on curious-umbral-gecko Rowan Quay→Opal Quay at 0.01 ETH. | [page](arb/2026-12-26/README.md) | [PDF](pdf/arb/2026-12-26.pdf) |
+| 2026-12-27 | 24.45 h observed, 5,736 polls, 4,964 candidates, 2 cleared costs, 1 would have fired; 268 chases; best +0.000015 ETH on curious-umbral-gecko Opal Cross→Juniper at 0.05 ETH. | [page](arb/2026-12-27/README.md) | [PDF](pdf/arb/2026-12-27.pdf) |
+| 2026-12-26 | 24.48 h observed, 5,760 polls, 4,893 candidates, 0 cleared costs, 0 would have fired; 260 chases; best -0.000006 ETH on curious-umbral-gecko Rowan Quay→Opal Quay at 0.01 ETH. | [page](arb/2026-12-26/README.md) | [PDF](pdf/arb/2026-12-26.pdf) |
 | 2026-12-25 | 24.51 h observed, 5,754 polls, 5,344 candidates, 0 cleared costs, 0 would have fired; 273 chases; best -0.000007 ETH on curious-oblique-egret Opal Cross→Juniper at 0.01 ETH. | [page](arb/2026-12-25/README.md) | [PDF](pdf/arb/2026-12-25.pdf) |
 | 2026-12-24 | 24.46 h observed, 5,757 polls, 5,310 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000002 ETH on lucky-glacial-urchin Rowan Cross→Opal Cross at 0.01 ETH. | [page](arb/2026-12-24/README.md) | [PDF](pdf/arb/2026-12-24.pdf) |
 | 2026-12-23 | 24.53 h observed, 5,759 polls, 4,992 candidates, 0 cleared costs, 0 would have fired; 275 chases; best -0.000007 ETH on lucky-glacial-urchin Rowan Cross→Juniper at 0.01 ETH. | [page](arb/2026-12-23/README.md) | [PDF](pdf/arb/2026-12-23.pdf) |

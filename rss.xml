@@ -5,13 +5,20 @@
     <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/</link>
     <atom:link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/rss.xml" rel="self" type="application/rss+xml"/>
     <description>What the lab's monitor-only observers saw, one line a day. No wallet, no orders, no proposals.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 06:08:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:12:06 +0000</lastBuildDate>
+    <item>
+      <title>Arbitrage, 2026-12-27</title>
+      <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-27/README.md</link>
+      <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-27/README.md</guid>
+      <pubDate>Mon, 28 Dec 2026 06:12:06 +0000</pubDate>
+      <description>24.45 h observed, 5,736 polls, 4,964 candidates, 2 cleared costs, 1 would have fired; 268 chases; best +0.000015 ETH on curious-umbral-gecko Opal Cross→Juniper at 0.05 ETH.</description>
+    </item>
     <item>
       <title>Arbitrage, 2026-12-26</title>
       <link>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-26/README.md</link>
       <guid isPermaLink="true">https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-26/README.md</guid>
-      <pubDate>Sun, 27 Dec 2026 06:08:35 +0000</pubDate>
-      <description>24.48 h observed, 5,740 polls, 4,877 candidates, 0 cleared costs, 0 would have fired; 260 chases; best -0.000006 ETH on curious-umbral-gecko Rowan Quay→Opal Quay at 0.01 ETH.</description>
+      <pubDate>Mon, 28 Dec 2026 06:12:05 +0000</pubDate>
+      <description>24.48 h observed, 5,760 polls, 4,893 candidates, 0 cleared costs, 0 would have fired; 260 chases; best -0.000006 ETH on curious-umbral-gecko Rowan Quay→Opal Quay at 0.01 ETH.</description>
     </item>
     <item>
       <title>Arbitrage, 2026-12-25</title>
