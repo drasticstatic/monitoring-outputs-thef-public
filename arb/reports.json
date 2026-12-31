@@ -2,6 +2,48 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-12-29",
+      "partial": false,
+      "generatedAt": "2026-12-30T06:18:11.964Z",
+      "line": "19.54 h observed, 4,583 polls, 4,161 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.",
+      "page": "arb/2026-12-29/README.md",
+      "pdf": "pdf/arb/2026-12-29.pdf",
+      "stats": {
+        "observedHours": 19.54,
+        "polls": 4583,
+        "candidates": 4161,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 217,
+        "studyObservedHours": 1551.87,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 29, 23:59 ET",
+        "block": 537951262
+      },
+      "bytes": 8885
+    },
+    {
+      "date": "2026-12-28",
+      "partial": false,
+      "generatedAt": "2026-12-30T06:18:11.639Z",
+      "line": "24.45 h observed, 5,712 polls, 5,192 candidates, 2 cleared costs, 0 would have fired; 278 chases; best +0.000004 ETH on curious-umbral-gecko Opal Cross→Juniper at 0.01 ETH.",
+      "page": "arb/2026-12-28/README.md",
+      "pdf": "pdf/arb/2026-12-28.pdf",
+      "stats": {
+        "observedHours": 24.45,
+        "polls": 5712,
+        "candidates": 5192,
+        "cleared": 2,
+        "wouldFire": 0,
+        "chases": 278,
+        "studyObservedHours": 1532.32,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 28, 23:59 ET",
+        "block": 537649166
+      },
+      "bytes": 9419
+    },
+    {
       "date": "2026-12-27",
       "partial": false,
       "generatedAt": "2026-12-28T06:12:06.481Z",
@@ -1346,5 +1388,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-12-28T06:12:06.514Z"
+  "updatedAt": "2026-12-30T06:18:11.971Z"
 }
