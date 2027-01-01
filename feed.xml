@@ -3,14 +3,28 @@
   <title>The lab&#x27;s observers (public, in costume)</title>
   <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml</id>
   <link rel="self" href="https://drasticstatic.github.io/monitoring-outputs-thef-public/feed.xml"/>
-  <updated>2026-12-30T06:18:11.964000+00:00</updated>
+  <updated>2027-01-01T05:03:37.787000+00:00</updated>
   <author><name>The lab's observers</name></author>
+  <entry>
+    <title>Arbitrage, 2026-12-31</title>
+    <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-31/README.md</id>
+    <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-31/README.md"/>
+    <updated>2027-01-01T05:03:37.787000+00:00</updated>
+    <summary>24.40 h observed, 5,740 polls, 5,685 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH.</summary>
+  </entry>
+  <entry>
+    <title>Arbitrage, 2026-12-30</title>
+    <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-30/README.md</id>
+    <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-30/README.md"/>
+    <updated>2027-01-01T05:03:37.397000+00:00</updated>
+    <summary>24.40 h observed, 5,759 polls, 5,347 candidates, 0 cleared costs, 0 would have fired; 284 chases; best -0.000001 ETH on plucky-hollow-walrus Rowan Cross→Rowan Quay at 0.05 ETH.</summary>
+  </entry>
   <entry>
     <title>Arbitrage, 2026-12-29</title>
     <id>https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-29/README.md</id>
     <link href="https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-29/README.md"/>
-    <updated>2026-12-30T06:18:11.964000+00:00</updated>
-    <summary>19.54 h observed, 4,583 polls, 4,161 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.</summary>
+    <updated>2026-12-31T06:10:27.159000+00:00</updated>
+    <summary>19.54 h observed, 4,603 polls, 4,171 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.</summary>
   </entry>
   <entry>
     <title>Arbitrage, 2026-12-28</title>

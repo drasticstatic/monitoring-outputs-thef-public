@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2026-12-30T06:18:11.964000+00:00",
+ "updatedAt": "2027-01-01T05:03:37.787000+00:00",
  "freshness": {
   "state": "current",
-  "hoursSinceNewestPage": 22.9,
+  "hoursSinceNewestPage": 0.0,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 66,
-  "observedHours": 1551.85,
-  "polls": 359582,
-  "candidates": 330019,
+  "days": 68,
+  "observedHours": 1600.65,
+  "polls": 371101,
+  "candidates": 341061,
   "clearedCosts": 54,
   "wouldHaveFired": 9,
-  "chases": 16706
+  "chases": 17270
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-29",
-   "heartbeat": "Dec 29, 23:59 ET"
+   "latest": "2026-12-31",
+   "heartbeat": "Dec 31, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,54 @@
  },
  "entries": [
   {
+   "date": "2026-12-31",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.40 h observed, 5,740 polls, 5,685 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.4,
+    "polls": 5740,
+    "candidates": 5685,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 280,
+    "studyObservedHours": 1600.66,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 31, 23:59 ET",
+    "block": 538560023
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-31/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-31.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.40 h observed, 5,759 polls, 5,347 candidates, 0 cleared costs, 0 would have fired; 284 chases; best -0.000001 ETH on plucky-hollow-walrus Rowan Cross→Rowan Quay at 0.05 ETH.",
+   "stats": {
+    "observedHours": 24.4,
+    "polls": 5759,
+    "candidates": 5347,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 284,
+    "studyObservedHours": 1576.27,
+    "studyTargetHours": 168,
+    "lastPoll": "Dec 30, 23:59 ET",
+    "block": 538260895
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2026-12-30/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2026-12-30.pdf"
+  },
+  {
    "date": "2026-12-29",
    "lane": "arbitrage",
    "partial": false,
-   "line": "19.54 h observed, 4,583 polls, 4,161 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.",
+   "line": "19.54 h observed, 4,603 polls, 4,171 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.",
    "stats": {
     "observedHours": 19.54,
-    "polls": 4583,
-    "candidates": 4161,
+    "polls": 4603,
+    "candidates": 4171,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 217,

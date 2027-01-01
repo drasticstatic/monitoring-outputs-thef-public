@@ -2,16 +2,58 @@
   "lane": "arbitrage",
   "reports": [
     {
+      "date": "2026-12-31",
+      "partial": false,
+      "generatedAt": "2027-01-01T05:03:37.787Z",
+      "line": "24.40 h observed, 5,740 polls, 5,685 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH.",
+      "page": "arb/2026-12-31/README.md",
+      "pdf": "pdf/arb/2026-12-31.pdf",
+      "stats": {
+        "observedHours": 24.4,
+        "polls": 5740,
+        "candidates": 5685,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 280,
+        "studyObservedHours": 1600.66,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 31, 23:59 ET",
+        "block": 538560023
+      },
+      "bytes": 9456
+    },
+    {
+      "date": "2026-12-30",
+      "partial": false,
+      "generatedAt": "2027-01-01T05:03:37.397Z",
+      "line": "24.40 h observed, 5,759 polls, 5,347 candidates, 0 cleared costs, 0 would have fired; 284 chases; best -0.000001 ETH on plucky-hollow-walrus Rowan Cross→Rowan Quay at 0.05 ETH.",
+      "page": "arb/2026-12-30/README.md",
+      "pdf": "pdf/arb/2026-12-30.pdf",
+      "stats": {
+        "observedHours": 24.4,
+        "polls": 5759,
+        "candidates": 5347,
+        "cleared": 0,
+        "wouldFire": 0,
+        "chases": 284,
+        "studyObservedHours": 1576.27,
+        "studyTargetHours": 168,
+        "lastPoll": "Dec 30, 23:59 ET",
+        "block": 538260895
+      },
+      "bytes": 9420
+    },
+    {
       "date": "2026-12-29",
       "partial": false,
-      "generatedAt": "2026-12-30T06:18:11.964Z",
-      "line": "19.54 h observed, 4,583 polls, 4,161 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.",
+      "generatedAt": "2026-12-31T06:10:27.159Z",
+      "line": "19.54 h observed, 4,603 polls, 4,171 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH.",
       "page": "arb/2026-12-29/README.md",
       "pdf": "pdf/arb/2026-12-29.pdf",
       "stats": {
         "observedHours": 19.54,
-        "polls": 4583,
-        "candidates": 4161,
+        "polls": 4603,
+        "candidates": 4171,
         "cleared": 0,
         "wouldFire": 0,
         "chases": 217,
@@ -20,7 +62,7 @@
         "lastPoll": "Dec 29, 23:59 ET",
         "block": 537951262
       },
-      "bytes": 8885
+      "bytes": 8887
     },
     {
       "date": "2026-12-28",
@@ -1388,5 +1430,5 @@
       "bytes": 4357
     }
   ],
-  "updatedAt": "2026-12-30T06:18:11.971Z"
+  "updatedAt": "2027-01-01T05:03:37.794Z"
 }
