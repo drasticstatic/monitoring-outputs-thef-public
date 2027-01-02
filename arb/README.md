@@ -4,7 +4,8 @@ One page per study day, written nightly by the arbitrage observer in costume (pa
 
 | Date | The day in one line | Page | PDF |
 |---|---|---|---|
-| 2026-12-31 | 24.40 h observed, 5,740 polls, 5,685 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH. | [README](2026-12-31/README.md) | [PDF](../pdf/arb/2026-12-31.pdf) |
+| 2027-01-01 | 24.00 h observed, 5,683 polls, 5,673 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on curious-umbral-gecko Rowan Quay→Juniper at 0.01 ETH. | [README](2027-01-01/README.md) | [PDF](../pdf/arb/2027-01-01.pdf) |
+| 2026-12-31 | 24.40 h observed, 5,759 polls, 5,696 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH. | [README](2026-12-31/README.md) | [PDF](../pdf/arb/2026-12-31.pdf) |
 | 2026-12-30 | 24.40 h observed, 5,759 polls, 5,347 candidates, 0 cleared costs, 0 would have fired; 284 chases; best -0.000001 ETH on plucky-hollow-walrus Rowan Cross→Rowan Quay at 0.05 ETH. | [README](2026-12-30/README.md) | [PDF](../pdf/arb/2026-12-30.pdf) |
 | 2026-12-29 | 19.54 h observed, 4,603 polls, 4,171 candidates, 0 cleared costs, 0 would have fired; 217 chases; best -0.000004 ETH on lucky-crystalline-narwhal Opal Cross→Opal Hill at 0.01 ETH. | [README](2026-12-29/README.md) | [PDF](../pdf/arb/2026-12-29.pdf) |
 | 2026-12-28 | 24.45 h observed, 5,712 polls, 5,192 candidates, 2 cleared costs, 0 would have fired; 278 chases; best +0.000004 ETH on curious-umbral-gecko Opal Cross→Juniper at 0.01 ETH. | [README](2026-12-28/README.md) | [PDF](../pdf/arb/2026-12-28.pdf) |
@@ -73,4 +74,4 @@ One page per study day, written nightly by the arbitrage observer in costume (pa
 | 2026-10-26 | 24.16 h observed, 5,704 polls, 3,289 candidates, 0 cleared costs, 0 would have fired; 97 chases; best -0.000007 ETH on plucky-hollow-walrus Juniper→Rowan Quay at 0.05 ETH. | [README](2026-10-26/README.md) | [PDF](../pdf/arb/2026-10-26.pdf) |
 | 2026-10-25 | 6.24 h observed, 1,481 polls, 432 candidates, 0 cleared costs, 0 would have fired; 0 chases; best -0.000008 ETH on curious-umbral-gecko Juniper→Rowan Quay at 0.05 ETH. | [README](2026-10-25/README.md) | [PDF](../pdf/arb/2026-10-25.pdf) |
 
-<sub>Index rewritten Jan 1, 00:03 ET. Machine-readable: [`reports.json`](reports.json).</sub>
+<sub>Index rewritten Jan 2, 00:03 ET. Machine-readable: [`reports.json`](reports.json).</sub>

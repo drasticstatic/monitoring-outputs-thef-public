@@ -1,25 +1,25 @@
 {
  "title": "The lab's observers (public, in costume)",
  "mode": "monitor-only: no wallet, no orders, no proposals",
- "updatedAt": "2027-01-01T05:03:37.787000+00:00",
+ "updatedAt": "2027-01-02T05:03:37.860000+00:00",
  "freshness": {
   "state": "current",
   "hoursSinceNewestPage": 0.0,
   "staleAfterHours": 36
  },
  "totals": {
-  "days": 68,
-  "observedHours": 1600.65,
-  "polls": 371101,
-  "candidates": 341061,
+  "days": 69,
+  "observedHours": 1624.65,
+  "polls": 376803,
+  "candidates": 346745,
   "clearedCosts": 54,
   "wouldHaveFired": 9,
-  "chases": 17270
+  "chases": 17550
  },
  "lanes": {
   "arbitrage": {
-   "latest": "2026-12-31",
-   "heartbeat": "Dec 31, 23:59 ET"
+   "latest": "2027-01-01",
+   "heartbeat": "Jan 1, 23:59 ET"
   },
   "perps": {
    "state": "not started",
@@ -28,14 +28,34 @@
  },
  "entries": [
   {
+   "date": "2027-01-01",
+   "lane": "arbitrage",
+   "partial": false,
+   "line": "24.00 h observed, 5,683 polls, 5,673 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on curious-umbral-gecko Rowan Quay→Juniper at 0.01 ETH.",
+   "stats": {
+    "observedHours": 24,
+    "polls": 5683,
+    "candidates": 5673,
+    "cleared": 0,
+    "wouldFire": 0,
+    "chases": 280,
+    "studyObservedHours": 1624.66,
+    "studyTargetHours": 168,
+    "lastPoll": "Jan 1, 23:59 ET",
+    "block": 538854716
+   },
+   "page": "https://drasticstatic.github.io/monitoring-outputs-thef-public/arb/2027-01-01/README.md",
+   "pdf": "https://drasticstatic.github.io/monitoring-outputs-thef-public/pdf/arb/2027-01-01.pdf"
+  },
+  {
    "date": "2026-12-31",
    "lane": "arbitrage",
    "partial": false,
-   "line": "24.40 h observed, 5,740 polls, 5,685 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH.",
+   "line": "24.40 h observed, 5,759 polls, 5,696 candidates, 0 cleared costs, 0 would have fired; 280 chases; best -0.000007 ETH on plucky-hollow-walrus Rowan Quay→Rowan Cross at 0.05 ETH.",
    "stats": {
     "observedHours": 24.4,
-    "polls": 5740,
-    "candidates": 5685,
+    "polls": 5759,
+    "candidates": 5696,
     "cleared": 0,
     "wouldFire": 0,
     "chases": 280,
